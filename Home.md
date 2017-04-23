@@ -3,12 +3,12 @@
 
     grammar Plus;
 
-expr: INT
+    expr: INT
 	| list
 	;
 
-list: '(' '+' expr expr ')'
+    list: '(' '+' expr expr ')'
 	;
 
-INT: [0-9]
-	;
+    INT: [0-9]
+    	;
