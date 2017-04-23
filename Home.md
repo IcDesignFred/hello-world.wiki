@@ -1,4 +1,7 @@
-			<plugin>
+# 目录是手动管理的正规目录时		
+
+
+<plugin>
 				<groupId>org.codehaus.mojo</groupId>
 				<artifactId>build-helper-maven-plugin</artifactId>
 				<version>1.8</version>
